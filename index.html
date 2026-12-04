@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CSS Practice Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <h1 class="head">My CSS Practice Page</h1>
+        <h2 class="head" id="bglime">Learning CSS Selectors and Specificity</h2>
+        <h3 class="head">Practicing Basic HTML and External CSS</h3>
+
+        <p>
+            This is my first paragraph for the CSS selectors assignment. It has no ID or class,
+            so it gets its white text colour directly from the p element selector.
+        </p>
+
+        <p id="para">
+            This is the second <span>paragraph</span> on the page. It uses an ID selector to change
+            the text colour to green, while the word inside the span tag becomes black and larger.
+        </p>
+
+        <p>
+            This is the third paragraph on the page. Just like the first one, it uses only the
+            default paragraph element styling defined in the external stylesheet.
+        </p>
+
+        <ul>
+            <li>Click <a href="https://www.tutedude.com" target="_blank"><mark>here</mark></a> to visit TuteDude.</li>
+            <li>Click <a href="https://www.google.com" target="_blank"><mark>here</mark></a> to visit Google.</li>
+        </ul>
+
+        <ol>
+            <li>Element selectors apply styles to all matching HTML tags.</li>
+            <li>Class selectors can style multiple elements with the same class name.</li>
+            <li>ID selectors target a single unique element on the page.</li>
+            <li>Descendant selectors style elements nested inside another element.</li>
+            <li>External CSS keeps structure and styling in separate files.</li>
+        </ol>
+    </main>
+
+</body>
+</html>

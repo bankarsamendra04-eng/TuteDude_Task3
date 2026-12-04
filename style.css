@@ -1,0 +1,66 @@
+/* Soft peach background for the page */
+body {
+    background-color: #ffdab9;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+/* Thin dark border around the main content area */
+main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 25px;
+    border: 1px solid #333333;
+}
+
+/* Class selector: dark blue text for all three headings */
+.head {
+    color: darkblue;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+/* ID selector: light lime background and red text (overrides .head) */
+#bglime {
+    background-color: #ccff90;
+    color: red;
+    padding: 6px 10px;
+}
+
+/* Element selector: white text and simple spacing for all paragraphs */
+p {
+    color: white;
+    margin-bottom: 14px;
+}
+
+/* ID selector: green text for the second paragraph */
+#para {
+    color: green;
+}
+
+/* Descendant selector: black and larger text for the word inside #para */
+#para span {
+    color: black;
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+/* Simple spacing for both lists */
+ul, ol {
+    padding-left: 24px;
+    margin-top: 14px;
+    margin-bottom: 14px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Element selector: style the word "here" inside the links without IDs or classes */
+mark {
+    background-color: yellow;
+    color: black;
+    padding: 1px 4px;
+    font-weight: bold;
+}
